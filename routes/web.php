@@ -10,6 +10,10 @@ Route::get('/tables', function () {
     return view('table');
 });
 
+Route::get('/create', function () {
+    return view('create');
+});
+
 Route::get('/button', function () {
     return view('button');
 });
